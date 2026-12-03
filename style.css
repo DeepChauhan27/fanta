@@ -422,13 +422,21 @@ button:hover {
     padding: 0.7rem 1.4rem;
     font-size: 1rem;
   }
-  .apple{
-    width: 113vw;
+  .a-can {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+  }
+  .apple {
+    width: 120vw;
     top: 26vh;
-    left: 44vw;
+    left: 45.5vw;
     transform: translate(-50%, -50%);
   }
-   .lemon{
+  .sprite {
+    width: 115vw;
+  }
+  .lemon {
     width: 72vw;
     top: 26vh;
     left: 44vw;
@@ -438,7 +446,10 @@ button:hover {
   .respo-slice {
     display: block;
   }
-  .respo-slice{
+  .respo-fanta {
+    width: 128vw;
+  }
+  .respo-slice {
     top: 1vh;
     width: 92vw;
   }

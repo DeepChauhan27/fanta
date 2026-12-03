@@ -111,7 +111,7 @@ mm.add("(max-width: 767px) and (orientation: portrait)", () => {
         scrollTrigger: {
             trigger: ".two",
             start: "0% 95%",
-            end: "50% 50%",
+            end: "top top",
             scrub: 1,
         }
     });
