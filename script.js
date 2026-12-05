@@ -124,7 +124,7 @@ mm.add("(max-width: 767px) and (orientation: portrait)", () => {
 
     t1.to(".slice-o", {
         top: "130%",
-        left: "5%",
+        left: "10%",
         width: "40vw",
     }, "orange");
 
@@ -141,7 +141,7 @@ mm.add("(max-width: 767px) and (orientation: portrait)", () => {
     }, "orange");
 
     t1.to(".orange", {
-        top: "140%",
+        top: "134%",
         left: "60%",
         width: "40vw",
     }, "orange");

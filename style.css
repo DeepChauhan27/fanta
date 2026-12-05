@@ -192,11 +192,14 @@ button {
   cursor: pointer;
   transition:
     transform 0.2s,
-    background 0.3s;
+    background 0.3s,
+    color 0.3s;
 }
 
 button:hover {
   transform: scale(1.05);
+  background: linear-gradient(to right, orangered, orange);
+  color: #fff;
 }
 
 .three {
@@ -336,12 +339,12 @@ button:hover {
     transform: translate(-50%, -50%);
   }
   .slice-o {
-    top: 22%;
-    left: 19%;
+    top: 25%;
+    left: 18.5%;
     width: 40vw;
   }
   .orange {
-    bottom: 23%;
+    bottom: 27%;
     right: 19%;
     width: 40vw;
   }
@@ -423,6 +426,7 @@ button:hover {
     font-size: 1rem;
   }
   .a-can {
+    width: 95vw;
     left: 50%;
     right: auto;
     transform: translateX(-50%);
@@ -434,11 +438,11 @@ button:hover {
     transform: translate(-50%, -50%);
   }
   .sprite {
-    width: 115vw;
+    width: 113vw;
   }
   .lemon {
     width: 72vw;
-    top: 26vh;
+    top: 23vh;
     left: 44vw;
     transform: translate(-50%, -50%);
   }
